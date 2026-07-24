@@ -1,6 +1,6 @@
-**EduTrack – Academic Performance Monitoring System
-**
-** About the Project**
+**EduTrack – Academic Performance Monitoring System**
+
+ **About the Project**
 
 EduTrack is a web-based Academic Performance Monitoring System developed to simplify and automate academic management in educational institutions. The system provides a centralized platform for administrators, teachers, students, and parents to efficiently manage and monitor academic activities.
 
