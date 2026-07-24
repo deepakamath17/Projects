@@ -1,0 +1,75 @@
+.login{
+    width: 350px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(156, 233, 175);
+    border-radius: 20px ;
+}
+body{width: 100%;
+    height: 100vh;
+    background-color: rgb(227, 235, 232);
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.inp{
+    width: 330px;
+    height: 30px;
+    border-radius: 20px;
+    border: 1px solid black;
+}
+.loghead{
+    font-size: 29px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+    color:rgb(0, 0, 0);
+
+}
+.btn{
+    width: 80px;
+    height:36px;
+    border-radius: 10px;
+    border:1px solid black;
+}
+
+
+
+
+/* Navbar styling */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+/* Title styling */
+.navbar h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    margin-right: 40px;
+    color: #000;
+}
+
+/* Navigation links */
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #333;
+}
+
+
+
